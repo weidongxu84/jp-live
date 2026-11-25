@@ -1,14 +1,38 @@
 # Japanese Artist Lives — Hong Kong, February 2027
 
 Collected per `AGENTS.md` and `COLLECTION_PLAN.md`. All dates/times in **HKT (UTC+8)**.
-Last updated: 2026-11-10.
+Last updated: 2026-11-25.
 
 Scope: Japanese singers, voice actors/actresses (声優), and bands performing in
 **Hong Kong** during **February 2027**.
 
 ## Confirmed events
 
-No source-backed events have been identified yet.
+### 1. angela — Live 2027 “All About StarChild?!” in Hong Kong
+- **artist:** angela (atsuko and KATSU)
+- **artist_type:** band (anisong duo)
+- **event_title:** angela Live 2027 ～All About StarChild?!～ in Hong Kong
+- **date:** 2027-02-02 (Tue)
+- **time:** Doors 19:00 / start 20:00 (HKT)
+- **venue:** PORTAL, 1/F, The Burrow, 212 Choi Hung Road, San Po Kong, Kowloon
+- **city:** Hong Kong
+- **ticket_info:** VIP HK$980 / GA HK$780, all standing, plus HK$32 KKTIX
+  handling fee per ticket. Public sale is scheduled for 2026-11-27 12:00 HKT.
+  VIP includes priority entry and viewing area, a commemorative pass, signed
+  postcard, and a post-show photo with the duo.
+- **source:**
+  - https://angela-official.com/news/26587 (official artist announcement)
+  - https://www.ed-production.com.hk/angela-live-2027-in-hk (official promoter)
+  - https://edproduction.kktix.cc/events/angela-hk-2027 (official ticketing)
+- **status:** confirmed
+- **notes:** Hong Kong show marking the StarChild label's 45th anniversary.
+  Tickets were not yet on sale at this check.
+
+## Verification notes — November 25
+
+- Added angela from its official announcement, promoter listing, and KKTIX page.
+  Public sale is scheduled for November 27; no other qualifying February date
+  was verified in this sweep.
 
 ## Verification notes — November 10
 

@@ -1,7 +1,7 @@
 # Japanese Artist Lives — Hong Kong, March 2027
 
 Collected per `AGENTS.md` and `COLLECTION_PLAN.md`. All dates/times in **HKT (UTC+8)**.
-Last updated: 2026-11-10.
+Last updated: 2026-11-25.
 
 Scope: Japanese singers, voice actors/actresses (声優), and bands performing in
 **Hong Kong** during **March 2027**.
@@ -44,6 +44,12 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **status:** on_sale
 - **notes:** Promoter: Live Nation Hong Kong. Standing admission requires
   age 12+ and height >=140 cm.
+
+## Verification notes — November 25
+
+- Rechecked March discovery sources. No additional qualifying Hong Kong date
+  was verified; newly reported Ayaka Ohashi Hong Kong meeting is scheduled for
+  April and is outside this collection period.
 
 ## Verification notes — November 10
 

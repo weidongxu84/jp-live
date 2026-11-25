@@ -1,7 +1,7 @@
 # Japanese Artist Lives — Hong Kong, January 2027
 
 Collected per `AGENTS.md` and `COLLECTION_PLAN.md`. All dates/times in **HKT (UTC+8)**.
-Last updated: 2026-11-10.
+Last updated: 2026-11-25.
 
 Scope: Japanese singers, voice actors/actresses (声優), and bands performing in
 **Hong Kong** during **January 2027**.
@@ -79,34 +79,37 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
   start 18:30 (HKT)
 - **venue:** PORTAL, 1/F, The Burrow, 212 Choi Hung Road, San Po Kong, Kowloon
 - **city:** Hong Kong
-- **ticket_info:** Prices, on-sale date, and ticketing platform TBA.
-  Reported replacement for the November 21 show; primary confirmation pending.
+- **ticket_info:** SVIP HK$1,280 / VIP HK$980 / A HK$480. SVIP includes a
+  personalized signed postcard, signed album, send-off, and entry gift; VIP
+  includes a signed postcard, send-off, and entry gift; A includes a printed-
+  signature postcard, send-off, and entry gift. Public sale is scheduled for
+  2026-11-27 12:00 HKT via art-mate.
 - **source:**
-  - https://timable.com/hk/en/event/6ae2e8161ede37ec9dd3bc5b/ (replacement-event report)
-  - https://gowheretoday.com/en/events/5708/spileben-special-event-in-hong-kong-2027 (listing, corroboration)
+  - https://www.art-mate.net/doc/102343 (organizer / ticketing)
   - https://acgevent.com/archives/40421 (postponement and replacement report)
-  - https://weibo.com/7906457270/RoMhJ7kCc (organizer post; not directly readable)
-- **status:** announced
-- **notes:** Timable attributes the announcement to Waku Waku Studio and reports
-  that venue issues caused the earlier postponement. The artist's old November
-  schedule remains online; the primary replacement announcement was not readable.
-  Date, venue, sessions, and organizer require primary-source verification.
+- **status:** confirmed
+- **notes:** The November 21 event was postponed and replaced by this event.
+  Organizer: waku waku / PBS研究所. Tickets were not yet on sale at this check.
 
 ### 5. 礒部花凜 (Karin Isobe) — Hong Kong Fan Meeting
 - **artist:** Karin Isobe (礒部花凜)
 - **artist_type:** voice_actor (声優 / singer)
 - **event_title:** 礒部花凜 香港ファンミーティング
 - **date:** 2027-01-10 (Sun)
-- **time:** TBA (HKT)
-- **venue:** Hong Kong; specific venue TBA
+- **time:** Matinee doors 12:30 / start 13:00; evening doors 16:30 / start
+  17:00 (HKT)
+- **venue:** Maggie Ballroom, 2/F, Eaton HK, 380 Nathan Road, Jordan, Kowloon
 - **city:** Hong Kong
-- **ticket_info:** Prices, sale date, and platform TBA.
+- **ticket_info:** S HK$980 / regular HK$480. S matinee includes a signed
+  photo; S evening includes a two-shot instant photo; regular includes a
+  send-off. Entry gift and a two-session attendance benefit are also listed.
+  Public sale began 2026-11-22 12:00 HKT via art-mate; live inventory was not
+  independently checked.
 - **source:**
-  - https://x.com/flashinglightCM/status/2116742027484250133 (official organizer)
-  - https://acgevent.com/archives/40396 (ACG media)
-- **status:** announced
-- **notes:** First Hong Kong fan meeting; the organizer has announced the date
-  but not the venue or session details.
+  - https://www.art-mate.net/tc/doc/102074 (organizer / ticketing)
+  - https://acgevent.com/archives/40396 (ACG media, announcement)
+- **status:** on_sale
+- **notes:** First Hong Kong fan meeting. Seating is assigned by the organizer.
 
 ### 6. MYTH & ROID — Tour 2026-2027 “I know your fire” in Hong Kong
 - **artist:** MYTH & ROID (Tom-H@ck and KIHOW)
@@ -281,6 +284,15 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
   - https://weibo.com/7997021369/RqLek0gVx (organizer post; login-gated)
 - **status:** announced
 - **notes:** Date, venue, and sessions require direct organizer confirmation.
+
+## Verification notes — November 25
+
+- Confirmed Spileben's replacement event from the art-mate organizer/ticketing
+  listing; added its venue, sessions, ticket tiers, and November 27 sale date.
+- Updated Karin Isobe's sessions, venue, ticket details, and on-sale status from
+  art-mate. Current ticket inventory was not independently checked.
+- Rechecked discovery sources for new January events; no additional qualifying
+  date was verified. Published on-sale status does not guarantee availability.
 
 ## Verification notes — November 10
 

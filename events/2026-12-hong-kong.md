@@ -1,7 +1,7 @@
 # Japanese Artist Lives — Hong Kong, December 2026
 
 Collected per `AGENTS.md` and `COLLECTION_PLAN.md`. All dates/times in **HKT (UTC+8)**.
-Last updated: 2026-11-10.
+Last updated: 2026-11-25.
 
 Scope: Japanese singers, voice actors/actresses (声優), and bands performing in
 **Hong Kong** during **December 2026**.
@@ -266,16 +266,24 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **artist_type:** voice_actor (声優 / singer)
 - **event_title:** 久保田未夢 香港粉絲見面會
 - **date:** 2026-12-19 (Sat)
-- **time:** TBA (HKT)
+- **time:** Session 1 doors 10:20 / start 11:00; Session 2 doors 15:50 / start
+  16:30 (HKT)
 - **venue:** Plaza Room, Novotel Century Hong Kong, 238 Jaffe Road, Wan Chai,
   Hong Kong Island
 - **city:** Hong Kong
-- **ticket_info:** Time, prices, and ticketing details TBA.
+- **ticket_info:** VIP HK$980 / regular HK$580, plus HK$12 UUTIX fee. VIP
+  includes a two-shot photo, signed photo handover, commemorative ticket, and
+  printed-signature postcard; regular includes a commemorative ticket, postcard,
+  and send-off. Tickets are listed via UUTIX; sale date and live inventory were
+  not independently verified.
 - **source:**
   - https://iris.dive2ent.com/news/detail.php?id=1136921 (official artist announcement)
   - https://www.weibo.com/9003928947/RoJx8l7pp (official organizer)
-- **status:** confirmed
-- **notes:** The October 28 artist announcement says further details will follow.
+  - https://www.uutix.com/detail?pId=4058 (ticketing)
+- **status:** on_sale
+- **notes:** UUTIX displayed a loading screen during this check; details were
+  corroborated by its indexed listing crawled November 24. Current inventory was
+  not independently verified.
 
 ### 16. She Her Her Hers — Special Live in Hong Kong 2026
 - **artist:** She Her Her Hers
@@ -346,6 +354,15 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **source:** https://x.com/yakushiji/status/2119414014380069030 (official artist)
 - **status:** confirmed
 - **notes:** Heart Sutra Music tenth-anniversary world tour.
+
+## Verification notes — November 25
+
+- Updated Miyu Kubota's session times, ticket tiers, and benefits from the UUTIX
+  listing. The live page did not render during this check, so inventory remains
+  unverified.
+- Rechecked discovery sources for new December announcements; no additional
+  qualifying event was verified. Existing ticket inventory was not comprehensively
+  checked.
 
 ## Verification notes — November 10
 

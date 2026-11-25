@@ -1,7 +1,7 @@
 # Japanese Artist Lives — Hong Kong, November 2026
 
 Collected per `AGENTS.md` and `COLLECTION_PLAN.md`. All dates/times in **HKT (UTC+8)**.
-Last updated: 2026-11-10.
+Last updated: 2026-11-25.
 
 Scope: Japanese singers, voice actors/actresses (声優), and bands performing in
 **Hong Kong** during **November 2026**.
@@ -741,6 +741,13 @@ No additional November listings meet the project verification standard yet.
 - **Kaito Hori (堀海登), November 14** — moved out of the calendar: the official
   ticket page describes an actor/professional mahjong player, not an in-scope
   singer, band, or voice actor. Source: https://www.art-mate.net/doc/99554.
+
+## Verification notes — November 25
+
+- Rechecked Yuuri's KKTIX listing and Joji's Live Nation page; both still
+  publish the announced show details. Current ticket inventory was not verified.
+- Events dated before November 25 are historical; their statuses are not current
+  ticket-availability claims. No additional qualifying November event was verified.
 
 ## Verification notes — November 10
 
