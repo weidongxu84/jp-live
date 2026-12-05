@@ -1,7 +1,7 @@
 # Japanese Artist Lives — Hong Kong, January 2027
 
 Collected per `AGENTS.md` and `COLLECTION_PLAN.md`. All dates/times in **HKT (UTC+8)**.
-Last updated: 2026-11-25.
+Last updated: 2026-12-05.
 
 Scope: Japanese singers, voice actors/actresses (声優), and bands performing in
 **Hong Kong** during **January 2027**.
@@ -48,8 +48,9 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
   - https://hk.eventcollection.info/events/2265/ (secondary listing)
 - **status:** confirmed
 - **notes:** EventCollection lists November 10 for the added matinee sale;
-  the artist's official announcement says November 6. Current inventory was
-  not independently checked.
+  the artist's official announcement says November 6. UUTIX's current listing
+  marks the 14:00 matinee sold out; evening-session availability was not
+  independently verified.
 
 ### 3. 藍井エイル (Eir Aoi) — LIVE TOUR 2026-2027 “UNBOUND”
 - **artist:** Eir Aoi (藍井エイル)
@@ -226,7 +227,29 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **notes:** Second of two Hong Kong dates. Ticket details are reported by media;
   the promoter's accessible date announcement does not contain them.
 
-### 12. いとうかなこ / 彩音 / 亜咲花 — Phantasm Archive
+### 12. 青山なぎさ (Nagisa Aoyama) — “Nagi Salon 2027” Mini Live & Fan Meeting
+- **artist:** Nagisa Aoyama (青山なぎさ)
+- **artist_type:** voice_actor (声優 / singer)
+- **event_title:** Nagi Salon 2027 ～青山なぎさ MINI LIVE&FAN MEETING in Hong Kong～
+- **date:** 2027-01-23 (Sat)
+- **time:** Matinee doors 12:30 / start 13:00; evening doors 17:30 / start 18:00 (HKT)
+- **venue:** PORTAL, 1/F, The Burrow, 212 Choi Hung Road, San Po Kong, Kowloon
+- **city:** Hong Kong
+- **ticket_info:** VIP HK$999 / general HK$699; obstructed-view general HK$599
+  is listed by ACGEvent. UUTIX's listing showed HK$599–999 and “coming soon”
+  on 2026-12-05, despite the published 2026-11-30 sale schedule; availability
+  needs confirmation.
+- **source:**
+  - https://aoyamanagisa.jp/news/4339 (official artist)
+  - https://www.uutix.com/ (official ticketing listing)
+  - https://show.bilibili.com/platform/detail.html?id=1008100 (official ticketing)
+  - https://acgevent.com/archives/40533 (sale schedule and ticket details)
+- **status:** announced
+- **notes:** Both sessions are reserved seating. Ticket-sale status is unclear
+  because the ticketing listing still showed “coming soon” after its announced
+  sale date.
+
+### 13. いとうかなこ / 彩音 / 亜咲花 — Phantasm Archive
 - **artist:** Kanako Ito (いとうかなこ), Ayane (彩音), Asaka (亜咲花)
 - **artist_type:** singer (anisong)
 - **event_title:** 科學之門 Phantasm Archive
@@ -246,7 +269,7 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **status:** confirmed
 - **notes:** Asaka's official announcement identifies all three performers.
 
-### 13. milet — Asia Tour 2027 in Hong Kong
+### 14. milet — Asia Tour 2027 in Hong Kong
 - **artist:** milet
 - **artist_type:** singer
 - **event_title:** milet Asia Tour 2027 in Hong Kong
@@ -269,7 +292,7 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **notes:** Hong Kong date of milet's second Asia tour. Organizers listed by
   art-mate: Clockenflap, NEON LIT, and Sony Music Hong Kong.
 
-### 14. 月音こな (Kona Tsukine) — “月猫游戏时刻” Fan Meeting
+### 15. 月音こな (Kona Tsukine) — “月猫游戏时刻” Fan Meeting
 - **artist:** Kona Tsukine (月音こな)
 - **artist_type:** voice_actor (声優 / singer)
 - **event_title:** 月音瑚奈「月猫游戏时刻」見面會
@@ -284,6 +307,15 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
   - https://weibo.com/7997021369/RqLek0gVx (organizer post; login-gated)
 - **status:** announced
 - **notes:** Date, venue, and sessions require direct organizer confirmation.
+
+## Verification notes — December 5
+
+- Added Nagisa Aoyama's January 23 mini live and fan meeting from her official
+  notice. Ticketing pages still showed “coming soon” after the announced
+  November 30 sale date, so the entry remains `announced`.
+- UUTIX's listing showed Ms.OOJA's matinee as sold out; evening availability
+  could not be verified. No further qualifying January event was confirmed in
+  this sweep. Ticket inventory was not comprehensively rechecked.
 
 ## Verification notes — November 25
 
