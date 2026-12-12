@@ -1,7 +1,7 @@
 # Japanese Artist Lives — Hong Kong, March 2027
 
 Collected per `AGENTS.md` and `COLLECTION_PLAN.md`. All dates/times in **HKT (UTC+8)**.
-Last updated: 2026-11-25.
+Last updated: 2026-12-12.
 
 Scope: Japanese singers, voice actors/actresses (声優), and bands performing in
 **Hong Kong** during **March 2027**.
@@ -26,7 +26,46 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
   sessions. EventCollection lists Peta+Exa+Zetta and two sessions; eventernote
   lists Yotta. Check the organizer for the final room and schedule.
 
-### 2. HOTEI (布袋寅泰) — World Tour 2027 “GUITARHYTHM”
+### 2. OGRE YOU ASSHOLE — Tour 2026-2027
+- **artist:** OGRE YOU ASSHOLE
+- **artist_type:** band (psychedelic rock)
+- **event_title:** OGRE YOU ASSHOLE TOUR 2026-2027 in Hong Kong
+- **date:** 2027-03-11 (Thu)
+- **time:** Doors 19:00 / start 20:00 (HKT)
+- **venue:** MOM Livehouse, Unit B39, 7 Seas Shopping Centre, 117-121 King's Road,
+  North Point, Hong Kong Island
+- **city:** Hong Kong
+- **ticket_info:** Advance HK$380 / door HK$480 via Zenegeist. Public sales are
+  listed as open; current inventory was not independently verified.
+- **source:**
+  - https://x.com/OYA_band/status/2124841536122994747 (official band)
+  - https://hk.eventcollection.info/events/2300/ (event listing and ticket link)
+  - https://timable.com/hk/en/event/6b055a78b9d49ee589ca69d8/OgreYou-Asshole-%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%83-2026-2027-%E9%A6%99%E6%B8%AF%E7%AB%99 (listing)
+- **status:** on_sale
+- **notes:** Zenegeist requires account registration; its live ticket page could
+  not be checked.
+
+### 3. KOKIA — “A Song Beyond Time” in Hong Kong
+- **artist:** KOKIA
+- **artist_type:** singer
+- **event_title:** KOKIA 2027 Concert “A Song Beyond Time” in Hong Kong
+- **date:** 2027-03-20 (Sat)
+- **time:** Doors 17:00 / start 18:00 (HKT)
+- **venue:** TIDES, Site 6, The Whampoa, 1 Tak On Street, Hung Hom, Kowloon
+- **city:** Hong Kong
+- **ticket_info:** SVIP HK$1,280 / VIP HK$1,080 / GA HK$780 / GA HK$480,
+  all reserved seating. Public sale is scheduled for 2026-12-18 12:00 HKT via
+  UUTIX.
+- **source:**
+  - https://www.kokia.com/news/15318/ (official artist)
+  - https://uutix.com/detail?pId=4105 (official ticketing)
+  - https://hk.eventcollection.info/events/2345/ (event listing)
+- **status:** confirmed
+- **notes:** First Hong Kong solo concert. The artist notice's summary contains
+  an apparent year typo (2026); its announcement and event listing identify
+  the performance as March 20, 2027.
+
+### 4. HOTEI (布袋寅泰) — World Tour 2027 “GUITARHYTHM”
 - **artist:** HOTEI (Tomoyasu Hotei / 布袋寅泰)
 - **artist_type:** singer (rock singer / guitarist)
 - **event_title:** HOTEI WORLD TOUR 2027 – GUITARHYTHM –
@@ -45,11 +84,18 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **notes:** Promoter: Live Nation Hong Kong. Standing admission requires
   age 12+ and height >=140 cm.
 
+## Verification notes — December 12
+
+- Added OGRE YOU ASSHOLE from the official band announcement and corroborating
+  ticket listing, and KOKIA from the official artist announcement and UUTIX.
+- KOKIA's sale is scheduled for December 18; current inventory is not applicable
+  yet.
+
 ## Verification notes — November 25
 
 - Rechecked March discovery sources. No additional qualifying Hong Kong date
-  was verified; newly reported Ayaka Ohashi Hong Kong meeting is scheduled for
-  April and is outside this collection period.
+  was verified at that time; Ayaka Ohashi's April meeting is now recorded in the
+  April dataset.
 
 ## Verification notes — November 10
 

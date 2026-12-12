@@ -1,6 +1,6 @@
 # JP Live HK
 
-A source-backed calendar of Japanese singers, bands, and voice actors performing in Hong Kong. The current collection covers November 2026 through March 2027, with all times in HKT (UTC+8).
+A source-backed calendar of Japanese singers, bands, and voice actors performing in Hong Kong. The current collection covers November 2026 through April 2027, with all times in HKT (UTC+8).
 
 ## Website
 
@@ -19,15 +19,14 @@ Each monthly section displays the data file's own update date. Event data remain
 - [January 2027 events](events/2027-01-hong-kong.md)
 - [February 2027 events](events/2027-02-hong-kong.md)
 - [March 2027 events](events/2027-03-hong-kong.md)
+- [April 2027 events](events/2027-04-hong-kong.md)
 - [Collection plan](COLLECTION_PLAN.md)
 
 Listings link to official artist, promoter, venue, or ticketing sources where possible. Confirm current time, availability, and ticket terms with the linked source before buying tickets or travelling.
 
-The November 3 refresh adds Emi Nitta, EMNW, MONO NO AWARE, and HOTEI, plus
-KASHIWA Daisuke and Spileben's reported replacement as unverified announcements.
-Yuki Kajiura is sold out; MYTH & ROID has entered public sale. No qualifying February
-event was verified. Monthly notes record access gaps and Spileben's reported
-postponement; unchanged ticket availability is not a fresh inventory guarantee.
+The December 12 refresh adds newly announced January-March events and extends
+coverage through April 2027. Ticket inventory is not guaranteed: Ms.OOJA's
+December 5 matinee sold-out observation could not be reconfirmed on December 12.
 
 ## Publishing changes
 

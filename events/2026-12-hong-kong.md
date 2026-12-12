@@ -1,7 +1,7 @@
 # Japanese Artist Lives — Hong Kong, December 2026
 
 Collected per `AGENTS.md` and `COLLECTION_PLAN.md`. All dates/times in **HKT (UTC+8)**.
-Last updated: 2026-11-25.
+Last updated: 2026-12-12.
 
 Scope: Japanese singers, voice actors/actresses (声優), and bands performing in
 **Hong Kong** during **December 2026**.
@@ -354,6 +354,13 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **source:** https://x.com/yakushiji/status/2119414014380069030 (official artist)
 - **status:** confirmed
 - **notes:** Heart Sutra Music tenth-anniversary world tour.
+
+## Verification notes — December 12
+
+- Rechecked Ms.OOJA's UUTIX page. It displayed event details, but ticket
+  availability was behind a security verification; the December 5 matinee
+  sold-out observation could not be reconfirmed. Evening inventory remains
+  unverified.
 
 ## Verification notes — November 25
 

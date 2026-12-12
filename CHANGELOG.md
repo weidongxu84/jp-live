@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Extended coverage through April 2027 and refreshed January-March listings with
+  newly announced Japanese artist events.
+- Added April dates for Ayaka, Ayaka Ohashi, and FES☆TIVE; the FES☆TIVE schedule
+  remains preliminary pending venue and performance-time details.
+- Rechecked Ms.OOJA ticket availability; the latest sold-out observation could
+  not be independently reconfirmed.
 - Refreshed November 2026-March 2027 data on November 3: added Emi Nitta, EMNW,
   MONO NO AWARE, HOTEI, and unverified KASHIWA Daisuke/Spileben announcements.
 - Updated Yuki Kajiura to sold out, MYTH & ROID to on sale, She Her Her Hers'
