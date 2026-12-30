@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Archived November and December 2026 unchanged; active coverage is January-May 2027.
+- Refreshed active listings on December 30, adding livehouse and voice-actor shows,
+  updating ticket details, and recording source-access gaps.
+- Added May dates for Kessoku Band, Mika Nakashima, and GAN (Takanori Iwata).
 - Extended coverage through April 2027 and refreshed January-March listings with
   newly announced Japanese artist events.
 - Added April dates for Ayaka, Ayaka Ohashi, and FES☆TIVE; the FES☆TIVE schedule

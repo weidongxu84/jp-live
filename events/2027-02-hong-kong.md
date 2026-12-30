@@ -1,7 +1,7 @@
 # Japanese Artist Lives — Hong Kong, February 2027
 
 Collected per `AGENTS.md` and `COLLECTION_PLAN.md`. All dates/times in **HKT (UTC+8)**.
-Last updated: 2026-12-12.
+Last updated: 2026-12-30.
 
 Scope: Japanese singers, voice actors/actresses (声優), and bands performing in
 **Hong Kong** during **February 2027**.
@@ -46,7 +46,24 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **status:** on_sale
 - **notes:** Release-tour Hong Kong date.
 
-### 3. 超ときめき♡宣伝部 (Cho Tokimeki♡Sendenbu) — Asia Tour 2027
+### 3. きただにひろし (Hiroshi Kitadani) — Asia Tour 2027
+- **artist:** Hiroshi Kitadani (きただにひろし / 北谷洋)
+- **artist_type:** singer (anisong)
+- **event_title:** HIROSHI KITADANI ASIA TOUR 2027 NAKAMA NO SHIRUSHIx IN HONG KONG
+- **date:** 2027-02-18 (Thu)
+- **time:** Start 20:00 (HKT); doors TBA
+- **venue:** PORTAL, 1/F, The Burrow, 212 Choi Hung Road, San Po Kong, Kowloon
+- **city:** Hong Kong
+- **ticket_info:** VIP HK$980 / GA HK$680, all standing, plus HK$32 fee per
+  ticket via KKTIX. Public sale began 2026-12-28 12:00 HKT.
+- **source:**
+  - https://www.ed-production.com.hk/hiroshi-kitadani-asia-tour-2027-in-hk (official promoter)
+  - https://edproduction.kktix.cc/events/hiroshi-kitadani-2027-hk (official ticketing)
+- **status:** on_sale
+- **notes:** Ages 12+. VIP includes priority entry/viewing area, a pass, signed
+  postcard, and individual photo. Current tier inventory was not checked.
+
+### 4. 超ときめき♡宣伝部 (Cho Tokimeki♡Sendenbu) — Asia Tour 2027
 - **artist:** Cho Tokimeki♡Sendenbu (超ときめき♡宣伝部)
 - **artist_type:** band (idol group)
 - **event_title:** TOKISEN ASIA TOUR 2027 “FOREVER WITH YOU” in Hong Kong
@@ -61,7 +78,7 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
   promoter (Puffin Entertainment); performance time and ticketing details are
   forthcoming.
 
-### 4. 富田麻帆 (Maho Tomita) — Hong Kong Mini Live & Fan Meeting
+### 5. 富田麻帆 (Maho Tomita) — Hong Kong Mini Live & Fan Meeting
 - **artist:** Maho Tomita (富田麻帆)
 - **artist_type:** voice_actor (声優 / singer)
 - **event_title:** 富田麻帆香港迷你演唱見面會
@@ -70,15 +87,34 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **venue:** P'Artiste, 38 Nelson Street, Mong Kok, Kowloon
 - **city:** Hong Kong
 - **ticket_info:** VIP HK$999 / bilibili RMB940. Public sale is scheduled for
-  2026-12-18 at 12:00 HKT for the matinee and 12:30 HKT for the evening.
+  2026-12-18 at 12:00 HKT for the matinee and 12:30 HKT for the evening;
+  that scheduled date has passed, but live inventory was not verified.
 - **source:**
   - https://hk.eventcollection.info/events/2342/ (event listing and ticket details)
   - https://weibo.com/5626207236/5374546493571744 (organizer announcement)
+  - https://www.uutix.com/detail?pId=4106 (ticket link from event listing)
 - **status:** confirmed
-- **notes:** Two reserved-seat sessions. Ticket sales had not yet begun at this
-  update.
+- **notes:** Two reserved-seat sessions. EventCollection now links public
+  ticket sales; primary-source sale status could not be rechecked.
 
-### 5. 結那 (Yuna) — Hong Kong Fan Meeting
+### 6. Aooo / asmi — Echoes Weekend Hong Kong, Day 1
+- **artist:** Aooo; opening guest asmi
+- **artist_type:** band
+- **event_title:** Echoes Weekend Hong Kong — Aooo
+- **date:** 2027-02-27 (Sat)
+- **time:** Doors 17:30 / start 18:30 (HKT)
+- **venue:** PORTAL, 1/F, The Burrow, 212 Choi Hung Road, San Po Kong, Kowloon
+- **city:** Hong Kong
+- **ticket_info:** Daily VIP HK$980 / GA HK$680; two-day VVIP HK$1,880.
+  Public sale began 2026-12-14 13:00 HKT via NEON LIT.
+- **source:**
+  - https://www.sonymusic.co.jp/artist/Aooo/info/589352 (official artist / label)
+  - https://www.tickets.neon-lit.com/echoes-weekend-2027 (official ticketing)
+- **status:** on_sale
+- **notes:** Aooo headline set with asmi opening. Ticket inventory could not
+  be checked because the ticket page returned a browser challenge.
+
+### 7. 結那 (Yuna) — Hong Kong Fan Meeting
 - **artist:** Yuna (結那)
 - **artist_type:** voice_actor (声優 / singer)
 - **event_title:** 結那香港見面會 2027
@@ -94,6 +130,30 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
   - https://hk.eventcollection.info/events/2323/ (event listing and sessions)
 - **status:** on_sale
 - **notes:** First Hong Kong fan meeting; both sessions are reserved seating.
+
+### 8. NOMELON NOLEMON / asmi — Echoes Weekend Hong Kong, Day 2
+- **artist:** NOMELON NOLEMON; opening guest asmi
+- **artist_type:** band
+- **event_title:** Echoes Weekend Hong Kong — NOMELON NOLEMON
+- **date:** 2027-02-28 (Sun)
+- **time:** Doors 17:30 / start 18:30 (HKT)
+- **venue:** PORTAL, 1/F, The Burrow, 212 Choi Hung Road, San Po Kong, Kowloon
+- **city:** Hong Kong
+- **ticket_info:** Daily VIP HK$980 / GA HK$680; two-day VVIP HK$1,880.
+  Public sale began 2026-12-14 13:00 HKT via NEON LIT.
+- **source:**
+  - https://www.sonymusic.co.jp/artist/Aooo/info/589352 (official artist / label)
+  - https://www.tickets.neon-lit.com/echoes-weekend-2027 (official ticketing)
+- **status:** on_sale
+- **notes:** NOMELON NOLEMON headline set with asmi opening. Current ticket
+  inventory was not checked.
+
+## Verification notes — December 30
+
+- Added Hiroshi Kitadani from ED Production and KKTIX; added both Echoes
+  Weekend dates from Sony Music's explicit lineup, times, prices, and sale date.
+- Rechecked Yuna's art-mate sale notice. Tomita's scheduled December 18 sale
+  date has passed; live availability remains unverified.
 
 ## Verification notes — December 12
 

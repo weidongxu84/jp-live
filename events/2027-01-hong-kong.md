@@ -1,7 +1,7 @@
 # Japanese Artist Lives — Hong Kong, January 2027
 
 Collected per `AGENTS.md` and `COLLECTION_PLAN.md`. All dates/times in **HKT (UTC+8)**.
-Last updated: 2026-12-12.
+Last updated: 2026-12-30.
 
 Scope: Japanese singers, voice actors/actresses (声優), and bands performing in
 **Hong Kong** during **January 2027**.
@@ -17,9 +17,9 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **venue:** Hall 5, AsiaWorld-Expo, 1 Airport Expo Boulevard, Chek Lap Kok
 - **city:** Hong Kong
 - **ticket_info:** HK$1,788 / HK$1,488 / HK$988 / HK$788, all standing.
-  Real-name KKTIX lottery registration closed 2026-11-08 23:59 HKT; results
-  are due November 13 at 12:00 and payment by November 15 at 23:59 HKT.
-  No general sale has been confirmed. Registration requires each attendee's
+  General sale began 2026-11-25 12:00 HKT via KKTIX and Trip.com; Trip.com's
+  first sale window ended December 17. Check KKTIX for current availability.
+  Registration requires each attendee's
   name and document number: Hong Kong/Macau identity card, mainland Exit-Entry
   Permit for Travelling to and from Hong Kong and Macau, or overseas passport,
   as applicable.
@@ -27,7 +27,7 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
   - https://bang-dream.com/events/mygo_9th_hongkong/ (official event announcement)
   - https://asiaworld-expo.kktix.cc/events/mygo-9th-live-2027 (official ticketing)
   - https://acgevent.com/archives/40371 (lottery results and payment dates)
-- **status:** confirmed
+- **status:** on_sale
 - **notes:** Organizers: EUPHORIC PRODUCTION HK and Neon Lit Music; special
   cooperation: Bushiroad Music. The official start time is provisional.
 
@@ -48,9 +48,9 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
   - https://hk.eventcollection.info/events/2265/ (secondary listing)
 - **status:** confirmed
 - **notes:** EventCollection lists November 10 for the added matinee sale;
-  the artist's official announcement says November 6. UUTIX's current listing
-  marks the 14:00 matinee sold out; evening-session availability was not
-  independently verified.
+  the artist's official announcement says November 6. A December 5 observation
+  marked the 14:00 matinee sold out, but it was not reconfirmed on December 12
+  or in this refresh. Current availability of both sessions is unverified.
 
 ### 3. 藍井エイル (Eir Aoi) — LIVE TOUR 2026-2027 “UNBOUND”
 - **artist:** Eir Aoi (藍井エイル)
@@ -82,15 +82,17 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **city:** Hong Kong
 - **ticket_info:** SVIP HK$1,280 / VIP HK$980 / A HK$480. SVIP includes a
   personalized signed postcard, signed album, send-off, and entry gift; VIP
-  includes a signed postcard, send-off, and entry gift; A includes a printed-
+  includes a signed postcard, send-off, and entry gift; A   includes a printed-
   signature postcard, send-off, and entry gift. Public sale is scheduled for
-  2026-11-27 12:00 HKT via art-mate.
+  2026-11-27 12:00 HKT via art-mate; that scheduled date has passed, but live
+  inventory was not checked.
 - **source:**
   - https://www.art-mate.net/doc/102343 (organizer / ticketing)
   - https://acgevent.com/archives/40421 (postponement and replacement report)
 - **status:** confirmed
 - **notes:** The November 21 event was postponed and replaced by this event.
-  Organizer: waku waku / PBS研究所. Tickets were not yet on sale at this check.
+  Organizer: waku waku / PBS研究所. The current art-mate terms specify that
+  staff, not the artist, hand over signed benefits.
 
 ### 5. 礒部花凜 (Karin Isobe) — Hong Kong Fan Meeting
 - **artist:** Karin Isobe (礒部花凜)
@@ -112,7 +114,23 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **status:** on_sale
 - **notes:** First Hong Kong fan meeting. Seating is assigned by the organizer.
 
-### 6. MYTH & ROID — Tour 2026-2027 “I know your fire” in Hong Kong
+### 6. Violent Magic Orchestra — Live in Hong Kong 2027
+- **artist:** Violent Magic Orchestra
+- **artist_type:** band
+- **event_title:** Violent Magic Orchestra Live in Hong Kong 2027
+- **date:** 2027-01-10 (Sun)
+- **time:** Doors 19:00 / start 20:00 (HKT)
+- **venue:** MOM Livehouse, Unit B39, 7 Seas Shopping Centre, 117-121 King's Road,
+  North Point, Hong Kong Island
+- **city:** Hong Kong
+- **ticket_info:** Advance HK$500 / door HK$600 via TickCats. Published sale
+  date: 2026-12-14 12:00 HKT; live inventory was not verified.
+- **source:** https://www.tickcats.com/event/vmo-hk-2027 (official ticketing)
+- **status:** confirmed
+- **notes:** Supporting act: Maniac. The static ticket page includes generic
+  unavailable-ticket messages; these do not establish that the show is sold out.
+
+### 7. MYTH & ROID — Tour 2026-2027 “I know your fire” in Hong Kong
 - **artist:** MYTH & ROID (Tom-H@ck and KIHOW)
 - **artist_type:** band
 - **event_title:** MYTH & ROID Tour 2026-2027 “I know your fire” in Hong Kong
@@ -133,7 +151,7 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
   Current availability of individual tiers was not independently checked.
   Organizer: ED Production.
 
-### 7. 高橋洋子 (Yoko Takahashi) — EVANGELION Live Tour “Nocturne”
+### 8. 高橋洋子 (Yoko Takahashi) — EVANGELION Live Tour “Nocturne”
 - **artist:** Yoko Takahashi (高橋洋子)
 - **artist_type:** singer (anisong)
 - **event_title:** YOKO TAKAHASHI EVANGELION Live Tour -夜想曲-Nocturne- in Hong Kong
@@ -153,7 +171,7 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **status:** announced
 - **notes:** Primary-source verification is pending.
 
-### 8. 阿部敦 (Atsushi Abe) — Hong Kong Fan Meeting 2027
+### 9. 阿部敦 (Atsushi Abe) — Hong Kong Fan Meeting 2027
 - **artist:** Atsushi Abe (阿部敦)
 - **artist_type:** voice_actor (声優)
 - **event_title:** 阿部敦 香港粉絲見面會 2027
@@ -170,7 +188,7 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **notes:** All seats are reserved. Ticket availability was not independently
   checked.
 
-### 9. MONO NO AWARE — “Passion Tour 2027” Live in Hong Kong
+### 10. MONO NO AWARE — “Passion Tour 2027” Live in Hong Kong
 - **artist:** MONO NO AWARE (物の哀れ)
 - **artist_type:** band (alternative rock)
 - **event_title:** DOMIPRODUCTION Present: Mono No Aware Passion Tour 2027 Live in Hong Kong
@@ -185,7 +203,7 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **status:** on_sale
 - **notes:** First Hong Kong headline performance. Organizer: Domi Production.
 
-### 10. YOASOBI — “SUPER PLANET” in Hong Kong, January 21
+### 11. YOASOBI — “SUPER PLANET” in Hong Kong, January 21
 - **artist:** YOASOBI
 - **artist_type:** band (pop duo)
 - **event_title:** YOASOBI ASIA-OCEANIA Tour 2026-2027 “SUPER PLANET” Live in Hong Kong
@@ -204,7 +222,7 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **notes:** First of two Hong Kong dates. Ticket details are reported by media;
   the promoter's accessible date announcement does not contain them.
 
-### 11. ONE OR EIGHT — Special SHOW CASE in Asia “-V8-”
+### 12. ONE OR EIGHT — Special SHOW CASE in Asia “-V8-”
 - **artist:** ONE OR EIGHT
 - **artist_type:** band (dance and vocal group)
 - **event_title:** ONE OR EIGHT Special SHOW CASE 2026-2027 in ASIA -V8-
@@ -225,7 +243,7 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
   photo for all ticket holders. An older media listing describes some benefits
   as raffles; check the organizer for current terms.
 
-### 12. YOASOBI — “SUPER PLANET” in Hong Kong, January 22
+### 13. YOASOBI — “SUPER PLANET” in Hong Kong, January 22
 - **artist:** YOASOBI
 - **artist_type:** band (pop duo)
 - **event_title:** YOASOBI ASIA-OCEANIA Tour 2026-2027 “SUPER PLANET” Live in Hong Kong
@@ -244,7 +262,7 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **notes:** Second of two Hong Kong dates. Ticket details are reported by media;
   the promoter's accessible date announcement does not contain them.
 
-### 13. 青山なぎさ (Nagisa Aoyama) — “Nagi Salon 2027” Mini Live & Fan Meeting
+### 14. 青山なぎさ (Nagisa Aoyama) — “Nagi Salon 2027” Mini Live & Fan Meeting
 - **artist:** Nagisa Aoyama (青山なぎさ)
 - **artist_type:** voice_actor (声優 / singer)
 - **event_title:** Nagi Salon 2027 ～青山なぎさ MINI LIVE&FAN MEETING in Hong Kong～
@@ -266,7 +284,7 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
   because the available status snapshot still showed “coming soon” after the
   sale date; a December 11 listing linked to public ticket sales.
 
-### 14. いとうかなこ / 彩音 / 亜咲花 — Phantasm Archive
+### 15. いとうかなこ / 彩音 / 亜咲花 — Phantasm Archive
 - **artist:** Kanako Ito (いとうかなこ), Ayane (彩音), Asaka (亜咲花)
 - **artist_type:** singer (anisong)
 - **event_title:** 科學之門 Phantasm Archive
@@ -286,7 +304,7 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **status:** confirmed
 - **notes:** Asaka's official announcement identifies all three performers.
 
-### 15. milet — Asia Tour 2027 in Hong Kong
+### 16. milet — Asia Tour 2027 in Hong Kong
 - **artist:** milet
 - **artist_type:** singer
 - **event_title:** milet Asia Tour 2027 in Hong Kong
@@ -309,7 +327,22 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **notes:** Hong Kong date of milet's second Asia tour. Organizers listed by
   art-mate: Clockenflap, NEON LIT, and Sony Music Hong Kong.
 
-### 16. kanekoayano (カネコアヤノ) — World Tour 2026/2027 Extra -ASIA-
+### 17. Eiichi Kyo (京英一) — “放心室” Asia Tour 2027
+- **artist:** Eiichi Kyo (京英一)
+- **artist_type:** singer
+- **event_title:** 京英一「放心室」Asia Tour 2027
+- **date:** 2027-01-26 (Tue)
+- **time:** Start 20:00 (HKT); doors TBA
+- **venue:** The Aftermath, Lower G/F, Sunny Building, 57-59 Wyndham Street, Central
+- **city:** Hong Kong
+- **ticket_info:** Advance HK$280 plus HK$7 fee / door HK$330 plus HK$8.25 fee
+  via APE. Public sale began 2026-12-28 12:00 HKT.
+- **source:** https://www.ape.events/event-details/eiichikyo2027hk (official ticketing)
+- **status:** on_sale
+- **notes:** Solo tour by the vocalist of Japanese band Yukiguni (雪國).
+  Current inventory was not checked.
+
+### 18. kanekoayano (カネコアヤノ) — World Tour 2026/2027 Extra -ASIA-
 - **artist:** kanekoayano (カネコアヤノ)
 - **artist_type:** band (indie rock)
 - **event_title:** kanekoayano World Tour 2026/2027 Extra -ASIA- in Hong Kong
@@ -324,7 +357,28 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **status:** on_sale
 - **notes:** Hong Kong date of the band's Asia tour.
 
-### 17. 月音こな (Kona Tsukine) — “月猫游戏时刻” Fan Meeting
+### 19. 小原莉子 (Riko Kohara) — Hong Kong Fan Meeting
+- **artist:** Riko Kohara (小原莉子)
+- **artist_type:** voice_actor (声優 / singer)
+- **event_title:** 小原莉子香港粉絲見面會
+- **date:** 2027-01-30 (Sat)
+- **time:** Reported matinee doors 11:30 / start 12:00; evening doors 16:30 /
+  start 17:00 (HKT)
+- **venue:** P'Artiste, B/F, 38 Nelson Street, Mong Kok, Kowloon
+- **city:** Hong Kong
+- **ticket_info:** Reported VIP HK$980 / regular HK$480, plus fees. Separate
+  session tickets via UUTIX; reported public sale date: 2026-12-24.
+- **source:**
+  - https://x.com/MiraiStageHK/status/2135981442576593245 (organizer; not directly readable)
+  - https://www.uutix.com/detail?pId=4080 (ticketing; HTTP 403)
+  - https://hk.eventcollection.info/events/2429/ (matinee listing)
+  - https://hk.eventcollection.info/events/2430/ (evening listing)
+  - https://anihk.com/news/riko-kohara-hong-kong-greeting-2027 (sale report)
+- **status:** announced
+- **notes:** Organizers: MIRAI STAGE and Maigo Neko. Primary-source details and
+  current ticket availability could not be independently verified.
+
+### 20. 月音こな (Kona Tsukine) — “月猫游戏时刻” Fan Meeting
 - **artist:** Kona Tsukine (月音こな)
 - **artist_type:** voice_actor (声優 / singer)
 - **event_title:** 月音瑚奈「月猫游戏时刻」見面會
@@ -345,7 +399,7 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **notes:** The ticket application lottery has closed; ticket allocation and
   any later general sale were not independently checked.
 
-### 18. 希水汐 (Shio Kisui) — Hong Kong Fan Meeting
+### 21. 希水汐 (Shio Kisui) — Hong Kong Fan Meeting
 - **artist:** Shio Kisui (希水しお)
 - **artist_type:** voice_actor (声優)
 - **event_title:** 希水汐香港粉絲見面會
@@ -362,6 +416,20 @@ Scope: Japanese singers, voice actors/actresses (声優), and bands performing i
 - **status:** announced
 - **notes:** EventCollection lists the venue and UUTIX; time and ticket details
   remain TBA.
+
+## Verification notes — December 30
+
+- Added Violent Magic Orchestra and Eiichi Kyo from official ticket pages;
+  added Riko Kohara as an `announced` lead with primary-source access gaps.
+- MyGO!!!!!'s official page now confirms general sale from November 25.
+  Rechecked Spileben's benefit terms and removed its stale pre-sale note.
+- Discovery included EventCollection, ACGEvent, art-mate, and ED Production.
+  Promoter Facebook feeds were not fully readable. UUTIX returned HTTP 403;
+  Ticketflap and NEON LIT returned browser challenges.
+- Existing prices and inventory were not all reverified. YOASOBI's newly
+  listed 20:00 time remains unverified against primary sources; retained TBA.
+- Excluded cinema screenings/live viewings, actor-only meetings, Macau dates,
+  and undated leads from the in-person artist listings.
 
 ## Verification notes — December 12
 

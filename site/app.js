@@ -1,10 +1,9 @@
 const sources = [
-  { file: "2026-11-hong-kong.md", id: "november", label: "November 2026", year: 2026, month: 11 },
-  { file: "2026-12-hong-kong.md", id: "december", label: "December 2026", year: 2026, month: 12 },
   { file: "2027-01-hong-kong.md", id: "january", label: "January 2027", year: 2027, month: 1 },
   { file: "2027-02-hong-kong.md", id: "february", label: "February 2027", year: 2027, month: 2 },
   { file: "2027-03-hong-kong.md", id: "march", label: "March 2027", year: 2027, month: 3 },
   { file: "2027-04-hong-kong.md", id: "april", label: "April 2027", year: 2027, month: 4 },
+  { file: "2027-05-hong-kong.md", id: "may", label: "May 2027", year: 2027, month: 5 },
 ];
 
 const text = (value) => value.replace(/\s+/g, " ").trim();
